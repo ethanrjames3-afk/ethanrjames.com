@@ -21,12 +21,12 @@ gallery:
     href: "https://astroedits.com/#nasa_carina"
 ---
 
-[Astro Edits](https://astroedits.com) is a free web app I built for recoloring famous space telescope images. Pick a release image from NASA's Roman, Webb, Hubble, Euclid or Chandra telescopes, recolor it with simple sliders, and download your own version.
+[Astro Edits](https://astroedits.com) is a free web app I built for recoloring famous space telescope images. Pick a release image from the Roman, Webb, Hubble, Euclid or Chandra space telescopes, recolor it with simple sliders, and download your own version.
 
-- More than 30 starting images, from Webb's Pillars of Creation and Hubble's Ultra Deep Field to Roman's first images and Chandra's X-ray view of the Crab Nebula.
+- More than 30 starting images, from Webb's Pillars of Creation and Hubble's Ultra Deep Field to Roman's first images and Chandra's Crab Nebula.
 - One-click looks like Vivid, Gold & teal, Fire, Ice and Starless, then fine-tune each color channel by hand.
 - Hold to compare against the original, share a link to your exact edit, and download up to poster size on desktop.
 - Everything runs in the browser with WebGL, so nothing is uploaded.
-- Each telescope has its own page explaining how its images are made, with full image credits.
+- Each telescope has its own page explaining how its images are made, with sources.
 
 Astro Edits is an independent, unofficial hobby project. It isn't affiliated with or endorsed by NASA, ESA, CSA, STScI, the Euclid Consortium or the Chandra X-ray Center. Image credits are listed with each image below and on the site. The image at the top is Webb's Cosmic Cliffs (NASA, ESA, CSA, and STScI, CC BY 4.0), recolored in Astro Edits.
